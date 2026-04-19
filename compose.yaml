@@ -1,0 +1,21 @@
+services:
+  # app: # custom key name for our application service
+  #   build: .
+  #   volumes:
+  #     - ./:/app
+
+  ai-agent: # our AI agent service. i do not need to call this app because it is already defined as a separate service 
+    image: aiapostle4567/ai-agent:latest
+    ports:
+      - "8080:8000"
+      - "3000:8000"
+    
+
+
+
+
+
+# Dockerfile → defines app
+# compose.yaml → runs app
+# volumes → can override app files
+#http://localhost:8080/docs

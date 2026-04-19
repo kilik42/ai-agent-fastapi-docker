@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+*.env
+secrets.json
+credentials.json
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Installer / logs
+pip-log.txt
+pip-delete-this-directory.txt
+*.log
+
+# Test / coverage / type check caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local databases
+*.db
+*.sqlite3
+
+# Docker
+*.pid
+docker-compose.override.yml
+
+# AI agent outputs / runtime data
+outputs/
+tmp/
+cache/
+.chroma/
+faiss_index/
+vector_store/
+uploads/
+
+# Model / local artifacts
+models/
+checkpoints/
+
+# LangChain / LangGraph traces or local artifacts
+.langchain/
+.langgraph/
+
+# Optional: if using streamlit or gradio later
+.streamlit/secrets.toml
+
+# Node frontend, if added later
+node_modules/
